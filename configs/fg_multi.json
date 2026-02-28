@@ -1,0 +1,25 @@
+{
+  "training_episodes": 3000,
+  "visualize_steps": 500,
+  "environment": {
+    "step_penalty": -1.0,
+    "collect_reward": 50.0,
+    "drop_reward": 100.0,
+    "nest_pos": [5, 4],
+    "grid": [
+      [0, 1, -1, 0, 0, 0, 0, 1, 0, 1],
+      [0, 0, -1, 1, 0, 0, 0, 0, 0, 0],
+      [1, 0, -1, 0, 0, 1, 0, 0, 1, 0],
+      [0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      [0, 1, 0, 0, 0, 0, 0, 1, 0, 0],
+      [0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      [1, 0, 0, 1, 0, 0, 0, 0, 1, 0],
+      [0, 0, 1, 0, 0, 1, 0, 0, 0, 1]
+    ]
+  },
+  "smart_agent": {
+    "policy": { "epsilon": 1.0 },
+    "config": { "use_reflexes": true, "use_nest_memory": true, "nest_value": 9.0, "stuck_threshold": 9999 }
+  },
+  "competition": { "stuck_threshold": 5 }
+}
